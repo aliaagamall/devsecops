@@ -1,0 +1,9 @@
+rules:
+  - id: no-eval
+    languages:
+      - javascript
+    severity: ERROR
+    message: Avoid using eval() because it can execute untrusted code.
+    metadata:
+      cwe: CWE-95
+    pattern: eval($X)

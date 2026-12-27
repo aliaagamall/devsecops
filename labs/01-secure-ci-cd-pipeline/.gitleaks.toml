@@ -1,0 +1,5 @@
+[allowlist]
+description = "Exclude the intentional fake-token fixture used for scanner testing"
+paths = [
+  '''tests/fixtures/sample-token\.txt'''
+]
