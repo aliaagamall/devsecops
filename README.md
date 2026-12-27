@@ -36,8 +36,7 @@ The goal is to understand security concepts and apply them through real-world sc
 - **Automation:** Bash
 
 ## Repository Structure
-
-\`\`\`text
+```text
 devsecops/
 ├── 01-devsecops-core-principles.md
 └── labs/
@@ -50,10 +49,10 @@ devsecops/
         ├── check.sh
         ├── eslint.config.js
         ├── package.json
+        ├── package-lock.json
         ├── README.md
         └── semgrep.yml
-\`\`\`
-
+```
 ## Learning Approach
 
 Each lab follows an incremental, hands-on workflow:
