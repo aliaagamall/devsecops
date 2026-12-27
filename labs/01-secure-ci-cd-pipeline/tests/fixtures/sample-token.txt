@@ -1,0 +1,2 @@
+This file contains a fake token for security scanner testing.
+ghp_0123456789abcdef0123456789abcdef0123
