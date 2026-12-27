@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+config/*.env
+
+reports/*
+!reports/.gitkeep
+
+npm-debug.log*
+.DS_Store
