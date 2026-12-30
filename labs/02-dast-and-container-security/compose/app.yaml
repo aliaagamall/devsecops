@@ -1,0 +1,13 @@
+services:
+  bwapp:
+    image: raesene/bwapp:latest
+    container_name: bwapp
+    ports:
+      - "127.0.0.1:8080:80"
+    networks:
+      - dast-lab
+
+networks:
+  dast-lab:
+    external: true
+    name: dast-lab
