@@ -1,0 +1,20 @@
+include:
+  - app.yaml
+
+services:
+  zap-baseline:
+    image: ghcr.io/zaproxy/zaproxy:stable
+    depends_on:
+      - bwapp
+    command:
+      - zap-baseline.py
+      - -t
+      - http://bwapp/
+      - -m
+      - "2"
+      - -r
+      - bwapp-baseline.html
+    volumes:
+      - ../reports:/zap/wrk:rw
+    networks:
+      - dast-lab
